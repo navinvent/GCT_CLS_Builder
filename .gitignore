@@ -1,0 +1,17 @@
+# Built outputs -- regenerate with R/run_build.R
+output/
+*.gct
+*.cls
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+.vdoc.*
+# Never commit expression data
+*.rds
+*.rda
+*.h5ad
+*.loom
+*.bam
+*.vcf.gz

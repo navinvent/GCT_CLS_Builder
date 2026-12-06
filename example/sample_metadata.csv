@@ -1,0 +1,7 @@
+sample_id,phenotype,batch
+SMP_01,Treated,B1
+SMP_02,Treated,B1
+SMP_03,Treated,B1
+SMP_04,Control,B1
+SMP_05,Control,B1
+SMP_06,Control,B1
